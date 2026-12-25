@@ -1,0 +1,2 @@
+# Only for tests/browser.py. Then run: playwright install chromium
+playwright

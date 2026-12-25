@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@theme { --font-sans:"Source Sans 3",system-ui,sans-serif; --font-serif:"Newsreader",Georgia,serif; --color-ink:#1e2833; --color-brand:#765c2e; --color-loss:#8e3b32; --color-warn:#80560f; --color-paper:#f3f2ee; --color-line:#d6d3ca; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { animation: none !important; transition: none !important; } }
+:focus-visible { outline: 2px solid var(--color-brand); outline-offset: 2px; }
+body { @apply bg-paper text-ink font-sans text-[1.05rem] leading-relaxed; }
+h1, h2, h3 { @apply font-serif; }
+h2 { @apply text-3xl mb-3; }
+.card { @apply bg-white border border-line p-4; }

@@ -1,0 +1,610 @@
+{
+ "name": "Tarangini Packaging Private Limited",
+ "note": "This company and every figure are made up.",
+ "incorporated": "2016-07-11",
+ "directors": [
+  {
+   "name": "Meera Joshi",
+   "joined": "2016-07-11",
+   "left": null,
+   "basis": "Named at incorporation"
+  },
+  {
+   "name": "Arvind Rao",
+   "joined": "2016-07-11",
+   "left": "2020-12-02",
+   "basis": "Named at incorporation"
+  },
+  {
+   "name": "Farah Khan",
+   "joined": "2020-12-02",
+   "left": null,
+   "basis": "Joining filing"
+  }
+ ],
+ "years": [
+  {
+   "fy": "2016-17",
+   "revenue": 18.4,
+   "profit": -3.1,
+   "margin": -16.8,
+   "source": "S1014",
+   "suspect": false,
+   "revised": false,
+   "revenueGrowth": null,
+   "profitChange": null
+  },
+  {
+   "fy": "2017-18",
+   "revenue": 96.4,
+   "profit": 4.1,
+   "margin": 4.3,
+   "source": "S1042",
+   "suspect": false,
+   "revised": false,
+   "revenueGrowth": 423.9,
+   "profitChange": 7.2
+  },
+  {
+   "fy": "2018-19",
+   "revenue": 214.7,
+   "profit": 18.2,
+   "margin": 8.5,
+   "source": "S1081",
+   "suspect": false,
+   "revised": false,
+   "revenueGrowth": 122.7,
+   "profitChange": 14.1
+  },
+  {
+   "fy": "2019-20",
+   "revenue": 198.3,
+   "profit": -22.6,
+   "margin": -11.4,
+   "source": "S1129",
+   "suspect": false,
+   "revised": false,
+   "revenueGrowth": -7.6,
+   "profitChange": -40.8
+  },
+  {
+   "fy": "2020-21",
+   "revenue": null,
+   "profit": null,
+   "margin": null,
+   "source": null,
+   "suspect": false,
+   "revised": false,
+   "revenueGrowth": null,
+   "profitChange": null
+  },
+  {
+   "fy": "2021-22",
+   "revenue": 412.9,
+   "profit": 29.8,
+   "margin": 7.2,
+   "source": "S1171",
+   "suspect": false,
+   "revised": true,
+   "revenueGrowth": null,
+   "profitChange": null
+  },
+  {
+   "fy": "2022-23",
+   "revenue": 638.0,
+   "profit": 54.0,
+   "margin": 8.5,
+   "source": "S1204",
+   "suspect": false,
+   "revised": false,
+   "revenueGrowth": 54.5,
+   "profitChange": 24.2
+  },
+  {
+   "fy": "2023-24",
+   "revenue": 8.91,
+   "profit": 0.77,
+   "margin": 8.6,
+   "source": "S1239",
+   "suspect": true,
+   "revised": false,
+   "revenueGrowth": null,
+   "profitChange": null
+  },
+  {
+   "fy": "2024-25",
+   "revenue": 1124.6,
+   "profit": 102.3,
+   "margin": 9.1,
+   "source": "S1266",
+   "suspect": false,
+   "revised": false,
+   "revenueGrowth": null,
+   "profitChange": null
+  }
+ ],
+ "timeline": [
+  {
+   "fy": "2016-17",
+   "events": [
+    {
+     "date": "2016-07-11",
+     "text": "Company set up with capital of ₹1.00 lakh."
+    }
+   ]
+  },
+  {
+   "fy": "2017-18",
+   "events": [
+    {
+     "date": "2017-10-28",
+     "text": "Yearly accounts for 2016-17 filed."
+    },
+    {
+     "date": "2017-11-26",
+     "text": "Annual return filed; shareholders: 2."
+    }
+   ]
+  },
+  {
+   "fy": "2018-19",
+   "events": [
+    {
+     "date": "2018-10-30",
+     "text": "Yearly accounts for 2017-18 filed."
+    },
+    {
+     "date": "2018-11-29",
+     "text": "Annual return filed; shareholders: 2."
+    },
+    {
+     "date": "2019-02-15",
+     "text": "New shares issued (15000), raising ₹45.00 lakh."
+    }
+   ]
+  },
+  {
+   "fy": "2019-20",
+   "events": [
+    {
+     "date": "2019-06-30",
+     "text": "Loan repaid: ₹1.20 crore, Sample Bank."
+    },
+    {
+     "date": "2019-10-29",
+     "text": "Yearly accounts for 2018-19 filed."
+    },
+    {
+     "date": "2020-01-20",
+     "text": "Loan registered: ₹1.20 crore, Sample Bank."
+    }
+   ]
+  },
+  {
+   "fy": "2020-21",
+   "events": [
+    {
+     "date": "2020-12-02",
+     "text": "Arvind Rao left the board."
+    },
+    {
+     "date": "2020-12-02",
+     "text": "Farah Khan joined the board."
+    },
+    {
+     "date": "2021-01-12",
+     "text": "Yearly accounts for 2019-20 filed."
+    }
+   ]
+  },
+  {
+   "fy": "2021-22",
+   "events": []
+  },
+  {
+   "fy": "2022-23",
+   "events": [
+    {
+     "date": "2022-10-27",
+     "text": "Yearly accounts for 2021-22 filed."
+    },
+    {
+     "date": "2022-12-15",
+     "text": "Yearly accounts for 2021-22 filed (revised)."
+    }
+   ]
+  },
+  {
+   "fy": "2023-24",
+   "events": [
+    {
+     "date": "2023-10-29",
+     "text": "Yearly accounts for 2022-23 filed."
+    },
+    {
+     "date": "2023-11-28",
+     "text": "Annual return filed; shareholders: 5."
+    }
+   ]
+  },
+  {
+   "fy": "2024-25",
+   "events": [
+    {
+     "date": "2024-10-30",
+     "text": "Yearly accounts for 2023-24 filed."
+    }
+   ]
+  },
+  {
+   "fy": "2025-26",
+   "events": [
+    {
+     "date": "2025-10-30",
+     "text": "Yearly accounts for 2024-25 filed."
+    }
+   ]
+  }
+ ],
+ "filings": [
+  {
+   "id": "S1001",
+   "form": "Incorporation",
+   "filed": "2016-07-11",
+   "financial_year": null,
+   "directors": [
+    "Meera Joshi",
+    "Arvind Rao"
+   ],
+   "capital_inr": 100000,
+   "text": "Company set up with capital of ₹1.00 lakh."
+  },
+  {
+   "id": "S1014",
+   "form": "Accounts",
+   "filed": "2017-10-28",
+   "financial_year": "2016-17",
+   "unit": "rupees",
+   "revenue": 1840000,
+   "profit": -310000,
+   "directors": [],
+   "text": "Yearly accounts for 2016-17 filed."
+  },
+  {
+   "id": "S1015",
+   "form": "Annual return",
+   "filed": "2017-11-26",
+   "financial_year": "2016-17",
+   "shareholders": 2,
+   "directors": [],
+   "text": "Annual return filed; shareholders: 2."
+  },
+  {
+   "id": "S1042",
+   "form": "Accounts",
+   "filed": "2018-10-30",
+   "financial_year": "2017-18",
+   "unit": "lakhs",
+   "revenue": 96.4,
+   "profit": 4.1,
+   "directors": [],
+   "text": "Yearly accounts for 2017-18 filed."
+  },
+  {
+   "id": "S1043",
+   "form": "Annual return",
+   "filed": "2018-11-29",
+   "financial_year": "2017-18",
+   "shareholders": 2,
+   "directors": [],
+   "text": "Annual return filed; shareholders: 2."
+  },
+  {
+   "id": "S1077",
+   "form": "Share allotment",
+   "filed": "2019-02-15",
+   "financial_year": null,
+   "shares": 15000,
+   "raised_inr": 4500000,
+   "directors": [],
+   "text": "New shares issued (15000), raising ₹45.00 lakh."
+  },
+  {
+   "id": "S1190",
+   "form": "Loan repaid",
+   "filed": "2019-06-30",
+   "financial_year": null,
+   "lender": "Sample Bank",
+   "amount_inr": 12000000,
+   "directors": [],
+   "text": "Loan repaid: ₹1.20 crore, Sample Bank."
+  },
+  {
+   "id": "S1081",
+   "form": "Accounts",
+   "filed": "2019-10-29",
+   "financial_year": "2018-19",
+   "unit": "lakhs",
+   "revenue": 214.7,
+   "profit": 18.2,
+   "directors": [],
+   "text": "Yearly accounts for 2018-19 filed."
+  },
+  {
+   "id": "S1102",
+   "form": "Loan registered",
+   "filed": "2020-01-20",
+   "financial_year": null,
+   "lender": "Sample Bank",
+   "amount_inr": 12000000,
+   "directors": [],
+   "text": "Loan registered: ₹1.20 crore, Sample Bank."
+  },
+  {
+   "id": "S1130",
+   "form": "Director left",
+   "filed": "2020-12-02",
+   "financial_year": null,
+   "name": "Arvind Rao",
+   "directors": [],
+   "text": "Arvind Rao left the board."
+  },
+  {
+   "id": "S1131",
+   "form": "Director joined",
+   "filed": "2020-12-02",
+   "financial_year": null,
+   "name": "Farah Khan",
+   "directors": [],
+   "text": "Farah Khan joined the board."
+  },
+  {
+   "id": "S1129",
+   "form": "Accounts",
+   "filed": "2021-01-12",
+   "financial_year": "2019-20",
+   "unit": "lakhs",
+   "revenue": 198.3,
+   "profit": -22.6,
+   "directors": [],
+   "text": "Yearly accounts for 2019-20 filed."
+  },
+  {
+   "id": "S1166",
+   "form": "Accounts",
+   "filed": "2022-10-27",
+   "financial_year": "2021-22",
+   "unit": "lakhs",
+   "revenue": 402.9,
+   "profit": 31.5,
+   "directors": [],
+   "text": "Yearly accounts for 2021-22 filed."
+  },
+  {
+   "id": "S1171",
+   "form": "Accounts",
+   "filed": "2022-12-15",
+   "financial_year": "2021-22",
+   "unit": "lakhs",
+   "revenue": 412.9,
+   "profit": 29.8,
+   "note": "Revised",
+   "directors": [],
+   "text": "Yearly accounts for 2021-22 filed (revised)."
+  },
+  {
+   "id": "S1204",
+   "form": "Accounts",
+   "filed": "2023-10-29",
+   "financial_year": "2022-23",
+   "unit": "crores",
+   "revenue": 6.38,
+   "profit": 0.54,
+   "directors": [],
+   "text": "Yearly accounts for 2022-23 filed."
+  },
+  {
+   "id": "S1205",
+   "form": "Annual return",
+   "filed": "2023-11-28",
+   "financial_year": "2022-23",
+   "shareholders": 5,
+   "directors": [],
+   "text": "Annual return filed; shareholders: 5."
+  },
+  {
+   "id": "S1239",
+   "form": "Accounts",
+   "filed": "2024-10-30",
+   "financial_year": "2023-24",
+   "unit": "lakhs",
+   "revenue": 8.91,
+   "profit": 0.77,
+   "directors": [],
+   "text": "Yearly accounts for 2023-24 filed."
+  },
+  {
+   "id": "S1266",
+   "form": "Accounts",
+   "filed": "2025-10-30",
+   "financial_year": "2024-25",
+   "unit": "lakhs",
+   "revenue": 1124.6,
+   "profit": 102.3,
+   "directors": [],
+   "text": "Yearly accounts for 2024-25 filed."
+  }
+ ],
+ "missingReturns": [
+  "2018-19",
+  "2019-20",
+  "2020-21",
+  "2021-22",
+  "2023-24",
+  "2024-25"
+ ],
+ "findings": [
+  {
+   "title": "Figures may use the wrong unit",
+   "severity": "High",
+   "kind": "Data issue",
+   "fy": "2023-24",
+   "what": "Reported revenue is ₹8.91 lakh, between ₹6.38 crore and ₹11.25 crore in nearby years. A unit 100 times larger would fit.",
+   "why": "It shows a collapse that may not have happened. This is an inference.",
+   "handled": "Kept as reported with a warning; left out of charts and growth figures.",
+   "sources": [
+    "S1239"
+   ]
+  },
+  {
+   "title": "No accounts for this year",
+   "severity": "High",
+   "kind": "Missing record",
+   "fy": "2020-21",
+   "what": "The data has no accounts for this year.",
+   "why": "The performance trend has a break.",
+   "handled": "Shown as a gap, never as zero.",
+   "sources": []
+  },
+  {
+   "title": "Annual returns not found",
+   "severity": "High",
+   "kind": "Missing record",
+   "fy": "2018-19, 2019-20, 2020-21, 2021-22, 2023-24, 2024-25",
+   "what": "No annual return for 6 of 9 financial years.",
+   "why": "Possible compliance gap, or incomplete data. Check the MCA record.",
+   "handled": "Marked as not in this data, not as unfiled.",
+   "sources": []
+  },
+  {
+   "title": "Loan dates conflict",
+   "severity": "High",
+   "kind": "Data issue",
+   "fy": "2019-20",
+   "what": "Repayment filed 2019-06-30, before the loan was registered on 2020-01-20.",
+   "why": "The loan's status cannot be confirmed.",
+   "handled": "Both records shown unchanged.",
+   "sources": [
+    "S1190",
+    "S1102"
+   ]
+  },
+  {
+   "title": "Accounts were revised",
+   "severity": "Medium",
+   "kind": "Data issue",
+   "fy": "2021-22",
+   "what": "Revenue went from ₹4.03 crore to ₹4.13 crore; profit from ₹31.50 lakh to ₹29.80 lakh.",
+   "why": "Two versions of the same year exist.",
+   "handled": "The latest version is used.",
+   "sources": [
+    "S1166",
+    "S1171"
+   ]
+  },
+  {
+   "title": "The company made a loss",
+   "severity": "Medium",
+   "kind": "Business signal",
+   "fy": "2016-17",
+   "what": "Loss of ₹3.10 lakh on revenue of ₹18.40 lakh.",
+   "why": "Losses reduce the money available to run the business.",
+   "handled": "Reported figure used.",
+   "sources": [
+    "S1014"
+   ]
+  },
+  {
+   "title": "The company made a loss",
+   "severity": "Medium",
+   "kind": "Business signal",
+   "fy": "2019-20",
+   "what": "Loss of ₹22.60 lakh on revenue of ₹1.98 crore.",
+   "why": "Losses reduce the money available to run the business.",
+   "handled": "Reported figure used.",
+   "sources": [
+    "S1129"
+   ]
+  },
+  {
+   "title": "Latest year not covered",
+   "severity": "Medium",
+   "kind": "Missing record",
+   "fy": "2025-26",
+   "what": "The latest accounts here are for 2024-25.",
+   "why": "The current position may differ.",
+   "handled": "No estimate is made.",
+   "sources": []
+  },
+  {
+   "title": "Unusual date format",
+   "severity": "Low",
+   "kind": "Data issue",
+   "fy": "2018-19",
+   "what": "A date was written as 29/10/2019.",
+   "why": "Mixed formats can break sorting.",
+   "handled": "Converted to a standard date where readable.",
+   "sources": [
+    "S1081"
+   ]
+  },
+  {
+   "title": "Filing recorded twice",
+   "severity": "Low",
+   "kind": "Data issue",
+   "fy": "2018-19",
+   "what": "Filing S1081 appears more than once.",
+   "why": "It could be double counted.",
+   "handled": "Counted once.",
+   "sources": [
+    "S1081"
+   ]
+  },
+  {
+   "title": "Sharp change in revenue",
+   "severity": "Low",
+   "kind": "Business signal",
+   "fy": "2017-18",
+   "what": "Revenue changed by +423.9% in one year.",
+   "why": "Worth understanding the cause; not by itself a problem.",
+   "handled": "Calculated from consecutive years.",
+   "sources": [
+    "S1042"
+   ]
+  },
+  {
+   "title": "Sharp change in revenue",
+   "severity": "Low",
+   "kind": "Business signal",
+   "fy": "2018-19",
+   "what": "Revenue changed by +122.7% in one year.",
+   "why": "Worth understanding the cause; not by itself a problem.",
+   "handled": "Calculated from consecutive years.",
+   "sources": [
+    "S1081"
+   ]
+  }
+ ],
+ "summary": [
+  {
+   "q": "What happened?",
+   "a": "Tarangini Packaging Private Limited has 18 unique filings in this data, starting with incorporation filed on 2016-07-11."
+  },
+  {
+   "q": "How did performance change?",
+   "a": "Revenue went from ₹18.40 lakh in 2016-17 to ₹11.25 crore in 2024-25. Profit went from -₹3.10 lakh to ₹1.02 crore."
+  },
+  {
+   "q": "Achievements and setbacks",
+   "a": "Highest profit: ₹1.02 crore in 2024-25. Losses in 2016-17, 2019-20."
+  },
+  {
+   "q": "What should you check?",
+   "a": "Figures may use the wrong unit; No accounts for this year; Annual returns not found; Loan dates conflict."
+  },
+  {
+   "q": "Overall direction",
+   "a": "Revenue is higher in 2024-25 than in 2016-17. Gaps or doubtful values may affect the picture, and it does not predict the future."
+  }
+ ]
+}

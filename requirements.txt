@@ -1,0 +1,3 @@
+# The app needs no third-party Python packages (standard library only).
+# Also install Node.js 20.19+ (LTS, includes npm): https://nodejs.org
+# JavaScript packages are listed in web/package.json and installed by start.py.
